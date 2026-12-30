@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #03040a;
+    background-image:
+      radial-gradient(circle at 12% 20%, rgba(255, 23, 68, 0.16), transparent 38%),
+      radial-gradient(circle at 88% 80%, rgba(0, 166, 255, 0.18), transparent 40%),
+      radial-gradient(circle at 50% 0%, rgba(0, 229, 255, 0.06), transparent 30%);
+    min-height: 100vh;
+  }
+}
+
+.glass-panel {
+  background: rgba(6, 9, 20, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-color: rgba(255, 23, 68, 0.22);
+}
+
+.glass-card {
+  background: rgba(8, 12, 26, 0.78);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 166, 255, 0.22);
+  transition: all 0.2s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(255, 23, 68, 0.45);
+  box-shadow:
+    -6px 0 22px rgba(255, 23, 68, 0.16),
+    6px 0 22px rgba(0, 166, 255, 0.22);
+}
+
+.neon-dual-btn {
+  background: linear-gradient(90deg, #ff1744 0%, #7c3aed 48%, #00a6ff 100%);
+  box-shadow:
+    -4px 0 18px rgba(255, 23, 68, 0.35),
+    4px 0 18px rgba(0, 166, 255, 0.4);
+}
+
+.neon-dual-btn:hover {
+  filter: brightness(1.12);
+}
+
+.neon-dual-text {
+  background: linear-gradient(90deg, #ff3b6b 0%, #e2e8f0 50%, #00e5ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(3, 4, 10, 0.7);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ff1744, #00a6ff);
+  border-radius: 9999px;
+}
